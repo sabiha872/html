@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Box Animation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      width: 100vw;
+      height: 100vh;
+      background-color: beige;
+      border: 5px solid black;
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      padding-left: 10px;
+    }
+
+    .box {
+      width: 150px;
+      height: 80px;
+      background-color: blue;
+      border-radius: 10px;
+      border: 2px solid yellow;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      animation-name: rightMovement;
+      animation-duration: 5s;
+      animation-iteration-count: 2;
+      animation-direction: alternate;
+    }
+
+    @keyframes rightMovement {
+      0% {
+        left: 0;
+      }
+      100% {
+        left: 1200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">Moving Box</div>
+  </div>
+</body>
+</html>
+
+        
+       

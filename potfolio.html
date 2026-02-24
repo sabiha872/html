@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>your portfolio</title>
+    <style>
+        /* basic styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            paddind: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+        .container {
+            width: 80%;
+            margin:0 auto;
+        }
+        .about, .projects., .contact {
+            padding: 50px 0;
+            text-align: center;
+        }
+        .about h2, .projects h2, .contact h2 {
+            font-size: 2.5em;
+           margin-bottom: 20px;
+        }
+        .about p {
+            font-size: 1.5em;
+            max-width: 800px;
+            margin 0 auto;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 20px;
+        }
+        .project-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .project-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .project-card h3 {
+            margin-top: 15px;
+            font-size: 1.5em;
+        }
+        .project-card p {
+            font-size: 1em;
+            margin-top: 10px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        .contact-form button {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .projects-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 480px) {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Your Name</h1>
+        <p>Web Developer | Designer | Creator</p>
+    </div>
+</header>
+
+<div class="container">
+    <!-- About Me Section -->
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm [Your Name], a passionate web developer with expertise in front-end technologies.
+            I specialize in creating clean, user-friendly websites and web applications. I'm skilled in HTML, CSS, JavaScript, and React.
+            I enjoy problem-solving and am always eager to learn new technologies and tools to improve my craft.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="project1.jpg" alt="Project 1">
+                <h3>Project 1</h3>
+                <p>This project is a personal blog built with HTML, CSS, and JavaScript. It features responsive design and interactive features.</p>
+            </div>
+            <div class="project-card">
+                <img src="project2.jpg" alt="Project 2">
+                <h3>Project 2</h3>
+                <p>A full-stack to-do list app built with React and Node.js. It supports CRUD operations and real-time updates.</p>
+            </div>
+            <div class="project-card">
+                <img src="project3.jpg" alt="Project 3">
+                <h3>Project 3</h3>
+                <p>This is an e-commerce website built with React and Firebase, providing a smooth shopping experience for users.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form" action="#" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2024 Your Name | <a href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn</a> | <a href="https://github.com/your-github" target="_blank">GitHub</a></p>
+</footer>
+
+</body>
+</html>
+    </style>
+</head>
+<body>
+    
+</body>
+</html>

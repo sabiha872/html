@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: blue;
+      transition: background-color 0.5s ease, transform 0.3s ease-in;
+    }
+
+    .box:hover {
+      background-color: red;
+      transform: scale(1.2);
+      transition-property: all;
+      transition-timing-function: linear;
+    }
+  </style>
+</head>
+<body>
+  <div class="box"></div>
+</body>
+</html>

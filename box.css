@@ -1,0 +1,13 @@
+#box {
+    background-color: blue;
+    color : white;
+    padding :20px;
+    text-align: center;
+    border-radius: 5px;
+}
+h1, h2 , h3 {
+    color: red;
+}
+button {
+    background-color: green;;
+}

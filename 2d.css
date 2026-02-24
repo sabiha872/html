@@ -1,0 +1,27 @@
+.box{
+    width: 400px;
+    height:400px;
+    background-color:beige;
+    border:2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all;
+    margin: auto;
+    transition: all  3s linear 1s;
+}
+   .container{
+    display: flex;
+    height: 100vh;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+   }
+  .box:hover{
+    transform: rotate(360deg);
+  }
+    p{
+       front-size: 36; 
+    }
+
+
